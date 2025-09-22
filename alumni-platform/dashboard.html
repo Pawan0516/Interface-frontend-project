@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | AlumniConnect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>🎓 AlumniConnect</h2>
+    <ul>
+      <li onclick="loadSection('home')">🏠 Dashboard</li>
+      <li onclick="loadSection('events')">📅 Events</li>
+      <li onclick="loadSection('jobs')">💼 Jobs</li>
+      <li onclick="loadSection('mentorship')">🤝 Mentorship</li>
+      <li onclick="logout()">🚪 Logout</li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <section class="main-content">
+    <header>
+      <h2 id="dashboardTitle">Welcome</h2>
+      <div class="profile">
+        <img src="https://via.placeholder.com/40" class="avatar">
+      </div>
+    </header>
+    <div id="dashboardContent" class="grid"></div>
+
+    <!-- Chart Section (only for Management) -->
+    <div id="chartSection" class="card" style="display:none;">
+      <h3>Engagement Analytics</h3>
+      <canvas id="engagementChart"></canvas>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
